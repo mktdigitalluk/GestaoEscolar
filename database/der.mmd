@@ -1,0 +1,24 @@
+erDiagram
+    ALUNOS ||--o{ MATRICULAS : "possui"
+    TURMAS ||--o{ MATRICULAS : "contém"
+    
+    ALUNOS {
+        int id PK
+        string nome
+        date data_nascimento
+        string cpf UK
+    }
+    
+    TURMAS {
+        int id PK
+        string descricao
+        int ano
+        int vagas
+    }
+    
+    MATRICULAS {
+        int id PK
+        int id_aluno FK
+        int id_turma FK
+        date data_matricula
+    }
